@@ -1,0 +1,6 @@
+
+# harunhudaitan.com Vulnerability Disclosure
+Contact: https://srs.s4e.io/harunhudaitan.com/report
+Acknowledgments: https://srs.s4e.io/harunhudaitan.com
+Preferred-Languages: en
+#s4e-verify-token: 0c10c8b3d1baf43735470ad0b844de23
