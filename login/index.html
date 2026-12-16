@@ -68,10 +68,12 @@
     </form>
   </div>
   <script>
-    // GitHub Pages is static: no backend to handle POST /login.
-    // Intercept submit and redirect to the success page client-side.
+    // GitHub Pages is static: no backend to handle POST /login, so a real
+    // Set-Cookie response header is impossible. Emulate it client-side:
+    // set the session cookie via document.cookie, then redirect to /success/.
     document.getElementById('loginForm').addEventListener('submit', function (e) {
       e.preventDefault();
+      document.cookie = 'session=abc123; Path=/';
       window.location.href = '/success/';
     });
   </script>
